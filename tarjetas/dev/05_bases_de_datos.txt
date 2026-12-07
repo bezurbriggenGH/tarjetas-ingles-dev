@@ -1,0 +1,42 @@
+# Bases de datos
+# Formato: FRENTE | RESPUESTA | DETALLE
+
+Primary key | Columna (o columnas) que identifica de forma única cada fila |
+Foreign key | Columna que referencia la primary key de otra tabla |
+Índice | Estructura (generalmente un B-tree) que acelera las búsquedas a costa de escrituras más lentas y más espacio |
+INNER JOIN | Devuelve solo las filas que tienen coincidencia en ambas tablas |
+LEFT JOIN | Todas las filas de la tabla izquierda, más las coincidencias de la derecha (o NULL) |
+FULL OUTER JOIN | Todas las filas de ambas tablas, con NULL donde no hay coincidencia |
+WHERE vs HAVING | WHERE filtra filas antes de agrupar. HAVING filtra grupos después del GROUP BY. |
+GROUP BY | Agrupa filas para aplicar agregaciones | COUNT, SUM, AVG, MIN, MAX
+Orden lógico de un SELECT | FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY → LIMIT |
+Normalización | Organizar las tablas para evitar redundancia y anomalías | 1FN, 2FN, 3FN.
+Desnormalización | Duplicar datos a propósito para leer más rápido |
+Transacción | Grupo de operaciones que se aplican todas o ninguna | BEGIN … COMMIT / ROLLBACK
+Atomicity (ACID) | La transacción se ejecuta completa o no se ejecuta |
+Consistency (ACID) | La base pasa de un estado válido a otro estado válido |
+Isolation (ACID) | Las transacciones concurrentes no se interfieren | Hay distintos niveles de aislamiento.
+Durability (ACID) | Una vez confirmada, la transacción sobrevive a fallas |
+Problema N+1 | Hacer 1 query para una lista y luego 1 query más por cada elemento | Se soluciona con JOIN o eager loading.
+Teorema CAP | Ante una partición de red, un sistema distribuido debe elegir entre consistencia y disponibilidad | Consistency, Availability, Partition tolerance.
+Consistencia eventual | Las réplicas terminan teniendo los mismos datos, pero no al instante |
+Replicación | Copiar los datos en varios servidores | Primario/réplica: escrituras al primario, lecturas a las réplicas.
+Sharding | Dividir los datos horizontalmente entre varios servidores según una clave |
+Escalado vertical vs horizontal | Vertical: una máquina más potente. Horizontal: más máquinas. |
+Migración (de base de datos) | Script versionado que cambia el esquema | Ej: agregar una columna.
+Stored procedure | Código guardado y ejecutado dentro de la base de datos |
+View | Consulta guardada que se usa como si fuera una tabla |
+PostgreSQL | Base relacional open source, muy completa | Soporta JSONB, extensiones y transacciones robustas.
+MySQL | Base relacional open source muy popular |
+SQLite | Base relacional en un solo archivo, sin servidor | Ideal para apps locales y móviles.
+MongoDB | Base NoSQL de documentos (tipo JSON) |
+Redis | Base clave-valor en memoria | Caché, sesiones, colas, rate limiting.
+Elasticsearch | Motor de búsqueda de texto completo y analítica |
+Connection pool | Conjunto de conexiones reutilizables a la base de datos | Evita abrir una conexión por cada request.
+Consulta parametrizada | Pasar los valores aparte del SQL | Previene SQL injection.
+DELETE vs TRUNCATE vs DROP | DELETE borra filas (con WHERE). TRUNCATE vacía la tabla. DROP elimina la tabla. |
+UNION vs UNION ALL | UNION elimina duplicados. UNION ALL los conserva (y es más rápido). |
+NULL en SQL | Valor desconocido. Se compara con IS NULL, no con = NULL. |
+EXPLAIN | Muestra el plan de ejecución de una query | Para detectar si se usa un índice o un full scan.
+OLTP vs OLAP | OLTP: muchas transacciones chicas (apps). OLAP: consultas analíticas grandes (data warehouse). |
+Soft delete | Marcar un registro como borrado (deleted_at) en lugar de eliminarlo |

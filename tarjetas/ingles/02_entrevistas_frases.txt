@@ -1,0 +1,45 @@
+# Frases útiles para entrevistas en inglés
+# Formato: FRENTE | RESPUESTA | EJEMPLO / NOTA
+
+Tell me about yourself. | Hablame de vos. (pregunta típica de apertura) | Answer: present, past, future. "Currently I'm..., before that..., now I'm looking for..."
+Walk me through your resume. | Contame tu recorrido según tu CV. | Keep it under two minutes.
+Why do you want to work here? | ¿Por qué querés trabajar acá? | Mention the product, the team and the tech.
+What are your strengths? | ¿Cuáles son tus fortalezas? | "I'm a fast learner and I communicate clearly."
+What's your biggest weakness? | ¿Cuál es tu mayor debilidad? | Say a real one and what you're doing to improve it.
+Where do you see yourself in five years? | ¿Dónde te ves en cinco años? | "Growing into a senior role and mentoring others."
+Tell me about a time when... | Contame una situación en la que... | Use the STAR method.
+STAR method | Situation, Task, Action, Result: estructura para contar experiencias | Situation → Task → Action → Result (with numbers if possible).
+Tell me about a challenging project. | Contame sobre un proyecto difícil. | Focus on what YOU did and what you learned.
+How do you handle disagreement? | ¿Cómo manejás un desacuerdo? | "I try to understand their point of view and rely on data."
+Do you have any questions for us? | ¿Tenés alguna pregunta para nosotros? | Always say yes. Ask about the team, process or challenges.
+What does a typical day look like? | ¿Cómo es un día típico? | Good question to ask at the end of the interview.
+How is the team structured? | ¿Cómo está organizado el equipo? | Another great question to ask the interviewer.
+What would success look like in this role? | ¿Qué sería tener éxito en este puesto? | Shows you care about impact.
+What are the next steps? | ¿Cuáles son los próximos pasos? | Ask this at the end of every interview.
+I'm not sure, but I would... | No estoy seguro, pero yo haría... | Better than staying silent.
+Let me think about that for a second. | Dejame pensarlo un segundo. | Buys time naturally.
+Could you repeat the question, please? | ¿Podrías repetir la pregunta? | Totally normal in interviews.
+Just to make sure I understand... | Solo para asegurarme de que entiendo... | Use it to clarify requirements.
+Can I ask a clarifying question? | ¿Puedo hacer una pregunta para aclarar? | Interviewers like candidates who clarify first.
+My approach would be to... | Mi enfoque sería... | Say your plan before writing code.
+One trade-off here is... | Una desventaja / compromiso acá es... | Talking about trade-offs sounds senior.
+I'd start with a brute-force solution. | Empezaría con una solución por fuerza bruta. | Then optimize.
+I'm currently working as... | Actualmente trabajo como... | I'm currently working as a QA analyst.
+I've been working with React for two years. | Trabajo con React desde hace dos años. | Present perfect continuous: have been + -ing.
+I was in charge of... | Estaba a cargo de... | I was in charge of the payments module.
+I took ownership of... | Me hice responsable de... | I took ownership of the migration.
+I collaborated closely with... | Colaboré de cerca con... | I collaborated closely with the design team.
+As a result, ... | Como resultado, ... | As a result, load time dropped by 40%.
+I'm passionate about... | Me apasiona... | I'm passionate about building clean user interfaces.
+I'm eager to learn. | Tengo muchas ganas de aprender. | Good for junior roles.
+I'm a quick learner. | Aprendo rápido. | Back it up with an example.
+I enjoy working in a team. | Disfruto trabajar en equipo. |
+I'm looking for a new challenge. | Busco un nuevo desafío. | Safe answer for "why are you leaving?"
+That's a great question. | Es una buena pregunta. | Use sparingly, not every time.
+Thank you for your time. | Gracias por tu tiempo. | Always close with this.
+I look forward to hearing from you. | Quedo a la espera de tu respuesta. | Typical closing in a follow-up email.
+I'd like to follow up on my application. | Quisiera hacer seguimiento de mi postulación. | Polite email after one week without answer.
+I'm open to relocation. | Estoy abierto a mudarme. |
+I'm comfortable working asynchronously. | Me siento cómodo trabajando de forma asincrónica. | Important for remote jobs.
+I'm flexible with my hours. | Tengo horarios flexibles. |
+I don't have experience with X yet, but... | Todavía no tengo experiencia con X, pero... | ...I've used Y, which is similar.

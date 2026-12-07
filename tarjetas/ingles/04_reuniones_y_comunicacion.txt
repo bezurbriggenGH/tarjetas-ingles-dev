@@ -1,0 +1,61 @@
+# Reuniones, Slack, emails y comunicación diaria en equipos remotos
+# Formato: FRENTE | RESPUESTA | EJEMPLO
+
+daily standup | reunión diaria corta del equipo | Yesterday I..., today I'll..., no blockers.
+blocker | bloqueante (algo que te impide avanzar) | I have a blocker: I don't have access to the repo.
+I'm blocked on... | Estoy trabado con... | I'm blocked on the API credentials.
+heads-up | aviso previo | Just a heads-up: the deploy is at 5 pm.
+FYI | For Your Information: para tu información | FYI, the meeting was moved to Thursday.
+ASAP | As Soon As Possible: lo antes posible | Please fix it ASAP.
+EOD / EOW | End Of Day / End Of Week: fin del día / de la semana | I'll have it done by EOD.
+ETA | Estimated Time of Arrival: tiempo estimado de entrega | What's the ETA for the fix?
+OOO | Out Of Office: fuera de la oficina / ausente | I'll be OOO on Monday.
+PTAL | Please Take A Look: por favor revisalo | PR is ready, PTAL.
+LGTM | Looks Good To Me: me parece bien (aprobación) | LGTM, ship it!
+TL;DR | Too Long; Didn't Read: resumen | TL;DR: we need more servers.
+IMO / IMHO | In My (Humble) Opinion: en mi opinión | IMO we should use Postgres.
+AFAIK | As Far As I Know: hasta donde sé | AFAIK the API is still in beta.
+WIP | Work In Progress: trabajo en curso | This PR is still WIP.
+sync / quick sync | reunión corta para alinearse | Can we have a quick sync about the design?
+to be on the same page | estar alineados / de acuerdo | Let's make sure we're all on the same page.
+action items | tareas pendientes acordadas | Let's review the action items.
+agenda | temario de la reunión | I'll share the agenda before the call.
+to schedule a meeting | agendar una reunión | Can we schedule a meeting for tomorrow?
+to reschedule | reprogramar | Can we reschedule to 3 pm?
+You're on mute. | Tenés el micrófono apagado. |
+Can you see my screen? | ¿Ves mi pantalla? |
+You're breaking up. | Se te corta (el audio). | Sorry, you're breaking up a bit.
+Could you speak a bit slower? | ¿Podrías hablar un poco más despacio? | Totally fine to ask.
+Let me share my screen. | Dejame compartir pantalla. |
+Sorry, go ahead. | Perdón, dale, seguí vos. | When two people talk at the same time.
+I'd like to add something. | Me gustaría agregar algo. |
+That makes sense. | Tiene sentido. |
+I see your point, but... | Entiendo tu punto, pero... | Polite way to disagree.
+I'm not sure I follow. | No estoy seguro de entenderte. |
+Could you elaborate on that? | ¿Podrías ampliar eso? |
+Let's take this offline. | Hablémoslo aparte (fuera de la reunión). |
+to circle back | retomar un tema más tarde | Let's circle back to this next week.
+bandwidth | capacidad / tiempo disponible (en sentido figurado) | I don't have the bandwidth for another project.
+deadline | fecha límite | The deadline is next Friday.
+to meet a deadline | cumplir un plazo | We managed to meet the deadline.
+to miss a deadline | no cumplir un plazo | We missed the deadline by two days.
+on track | encaminado, según lo previsto | The project is on track.
+behind schedule | atrasado | We're a bit behind schedule.
+ahead of schedule | adelantado | We finished ahead of schedule.
+stakeholder | parte interesada | We need approval from the stakeholders.
+feedback | comentarios, devolución | Thanks for the feedback!
+to give a shout-out | reconocer públicamente a alguien | Shout-out to Ana for fixing the outage.
+I'll keep you posted. | Te mantengo al tanto. |
+Sounds good. | Me parece bien. / Dale. | Very common reply in Slack.
+No worries. | No pasa nada / No hay problema. |
+My bad. | Mi culpa / Error mío. | Informal.
+I'll get right on it. | Me pongo con eso ya mismo. |
+Please find attached... | Adjunto... (formal en emails) | Please find attached the report.
+Thanks in advance. | Gracias de antemano. |
+Best regards, | Saludos cordiales, | Standard email closing.
+I hope this email finds you well. | Espero que estés bien. (apertura formal de email) |
+Let me know if you have any questions. | Avisame si tenés alguna pregunta. |
+to loop someone in | sumar a alguien a la conversación | I'll loop in the designer.
+to cc someone | poner en copia a alguien | I cc'd my manager on the email.
+one-on-one (1:1) | reunión individual con tu jefe | I have my 1:1 with my manager on Tuesday.
+retrospective (retro) | reunión para revisar qué salió bien y mal | What went well? What can we improve?

@@ -1,0 +1,56 @@
+# Conceptos fundamentales de programación (muy preguntados en entrevistas)
+# Formato: FRENTE | RESPUESTA | DETALLE
+
+Variable | Nombre que referencia un valor en memoria |
+Tipado estático vs dinámico | Estático: tipos verificados al compilar (Java, C#, TS). Dinámico: en ejecución (Python, JS). |
+Tipado fuerte vs débil | Fuerte: no convierte tipos implícitamente (Python). Débil: sí (JS: "5" * 2 = 10). |
+Compilado vs interpretado | Compilado: se traduce antes a código máquina (C, Go). Interpretado: se ejecuta al vuelo (Python). | Muchos usan bytecode + JIT (Java, C#, JS).
+Stack vs Heap | Stack: memoria rápida para llamadas y variables locales (LIFO). Heap: memoria dinámica para objetos. |
+Valor vs referencia | Por valor: se copia el dato. Por referencia: se comparte la dirección del mismo objeto. | En JS, los objetos se pasan como una copia de la referencia.
+Inmutabilidad | Un objeto no cambia después de creado: para modificarlo se crea uno nuevo. | Evita bugs por estado compartido.
+Función pura | Mismo input da siempre el mismo output, sin efectos secundarios. |
+Efecto secundario (side effect) | Cambio observable fuera de la función: escribir en disco, mutar una variable global, hacer un request. |
+Closure | Función que recuerda las variables del ámbito donde fue creada. | Ej. en JS: un contador que conserva su valor entre llamadas.
+Scope | Ámbito donde una variable es visible: global, de función, de bloque. |
+Hoisting (JS) | JS "eleva" las declaraciones al inicio de su ámbito. var queda undefined; let/const quedan en la zona muerta temporal. |
+Recursión | Una función que se llama a sí misma. Necesita un caso base. | Riesgo: stack overflow.
+Higher-order function | Función que recibe o devuelve otras funciones. | map, filter, reduce.
+Callback | Función que se pasa como argumento para ejecutarse después. |
+Promise | Objeto que representa un valor futuro: pending, fulfilled o rejected. |
+async / await | Sintaxis para escribir código asincrónico como si fuera secuencial. | Por debajo usa Promises (JS) o Tasks (C#).
+Event loop (JS) | Mecanismo que ejecuta el código JS de a una tarea, procesando callbacks de las colas cuando el stack está vacío. | Microtareas (Promises) antes que macrotareas (setTimeout).
+Concurrencia vs paralelismo | Concurrencia: manejar varias tareas intercaladas. Paralelismo: ejecutarlas literalmente al mismo tiempo. |
+Thread (hilo) | Unidad de ejecución dentro de un proceso. Los hilos comparten memoria. |
+Proceso vs hilo | Proceso: memoria propia y aislada. Hilo: vive dentro de un proceso y comparte su memoria. |
+Race condition | Error donde el resultado depende del orden de ejecución de hilos o tareas. | Se evita con locks, operaciones atómicas o inmutabilidad.
+Deadlock | Dos o más hilos se bloquean esperando recursos que tiene el otro. |
+Mutex / Lock | Mecanismo para que solo un hilo a la vez acceda a un recurso. |
+Encapsulamiento | Ocultar el estado interno y exponer solo una interfaz pública. | Pilar de OOP.
+Herencia | Una clase obtiene atributos y métodos de otra. | "Preferir composición sobre herencia".
+Polimorfismo | Un mismo mensaje o interfaz con distintas implementaciones. | Ej: shape.area() en Circle y Square.
+Abstracción | Exponer lo esencial y ocultar los detalles. | Pilar de OOP.
+Composición sobre herencia | Armar comportamiento combinando objetos en lugar de heredar. | Más flexible, menos acoplamiento.
+Interfaz | Contrato de métodos que una clase se compromete a implementar. |
+Clase abstracta | Clase que no se puede instanciar. Puede tener métodos implementados y otros abstractos. |
+Acoplamiento (coupling) | Cuánto depende un módulo de otro. Buscamos bajo acoplamiento. |
+Cohesión | Cuán relacionadas están las responsabilidades dentro de un módulo. Buscamos alta cohesión. |
+Inyección de dependencias | Pasarle a un objeto sus dependencias desde afuera en lugar de que las cree. | Facilita el testing (mocks).
+Single Responsibility (S de SOLID) | Una clase debería tener una sola razón para cambiar. |
+Open/Closed (O de SOLID) | Abierto a extensión, cerrado a modificación. |
+Liskov Substitution (L de SOLID) | Una subclase debe poder reemplazar a su clase base sin romper el programa. |
+Interface Segregation (I de SOLID) | Mejor muchas interfaces chicas y específicas que una gigante. |
+Dependency Inversion (D de SOLID) | Depender de abstracciones, no de implementaciones concretas. |
+Null / undefined | null: ausencia intencional de valor. undefined (JS): todavía sin asignar. |
+== vs === (JS) | == compara convirtiendo tipos. === compara valor y tipo. Usá ===. | 0 == "0" es true; 0 === "0" es false.
+Shallow vs deep copy | Shallow copia solo el primer nivel (comparte objetos internos). Deep copia todo. | JS: structuredClone() hace una deep copy.
+Serialización | Convertir un objeto en un formato transmisible (JSON, bytes). Lo inverso es deserializar. |
+Memoization | Guardar resultados de funciones costosas para reutilizarlos. |
+Lazy evaluation | Calcular un valor recién cuando se necesita. |
+Overloading vs overriding | Overloading: mismo nombre con distintos parámetros. Overriding: una subclase redefine un método. |
+Generics | Código parametrizado por tipo. | List<T>, Promise<T>.
+Exception handling | Manejar errores con try / catch / finally. |
+Fail fast | Detectar y reportar errores lo antes posible en lugar de seguir con datos inválidos. |
+Idempotencia | Ejecutar una operación varias veces da el mismo resultado que una sola vez. | GET, PUT y DELETE son idempotentes; POST no.
+Determinismo | Mismas entradas producen siempre las mismas salidas. |
+Big O | Notación que describe cómo crece el tiempo o la memoria con el tamaño de la entrada. |
+Algoritmo | Secuencia finita de pasos para resolver un problema. |

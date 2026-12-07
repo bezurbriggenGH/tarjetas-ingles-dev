@@ -1,0 +1,82 @@
+# Vocabulario técnico en inglés que se usa en el día a día de un dev
+# Formato: FRENTE | RESPUESTA | EJEMPLO
+
+to deploy | desplegar, publicar en un servidor | We deploy to production twice a week.
+to ship | lanzar, entregar (una funcionalidad) | We shipped the new dashboard yesterday.
+release | versión publicada / lanzamiento | The next release includes dark mode.
+to release | lanzar, publicar | We'll release version 2.0 in March.
+feature | funcionalidad | This feature is behind a feature flag.
+bug | error en el software | I found a bug in the login form.
+to fix | arreglar | I fixed the bug in the checkout.
+fix / hotfix | arreglo / arreglo urgente en producción | We pushed a hotfix at midnight.
+issue | problema / ticket | There's an open issue on GitHub about it.
+to troubleshoot | diagnosticar y resolver problemas | I spent the morning troubleshooting the server.
+to debug | depurar | I debugged the function step by step.
+to reproduce (repro) | reproducir (un error) | I can't reproduce the bug locally.
+workaround | solución provisoria, parche | There's a workaround until the real fix.
+edge case | caso límite | Don't forget the edge case of an empty list.
+corner case | caso muy raro (combinación de extremos) | That's a corner case we can ignore for now.
+outage | caída del servicio | We had a two-hour outage last night.
+downtime | tiempo fuera de servicio | The migration requires no downtime.
+to crash | colgarse, romperse | The app crashes when you upload a big file.
+to break | romper | Your change broke the tests.
+to refactor | reestructurar código sin cambiar su comportamiento | I refactored the payment service.
+codebase | base de código | The codebase is about 200k lines.
+legacy code | código heredado / viejo | Nobody wants to touch the legacy code.
+tech debt (technical debt) | deuda técnica | We need a sprint to pay down tech debt.
+to maintain | mantener | It's hard to maintain code without tests.
+maintainable | mantenible | Write small, maintainable functions.
+readable | legible | This code is not very readable.
+requirement | requisito | The requirements changed mid-sprint.
+scope | alcance | That's out of scope for this ticket.
+scope creep | crecimiento descontrolado del alcance | Be careful with scope creep.
+estimate | estimación | My estimate is three days.
+to estimate | estimar | How long would you estimate this task?
+trade-off | compromiso, costo-beneficio | It's a trade-off between speed and memory.
+bottleneck | cuello de botella | The database is the bottleneck.
+throughput | rendimiento (cantidad procesada por tiempo) | We doubled the throughput of the API.
+latency | latencia (demora) | Latency increased after the update.
+to optimize | optimizar | I optimized the query with an index.
+performance | rendimiento | Performance improved by 30%.
+reliable | confiable | We need a more reliable queue.
+scalable | escalable | The architecture must be scalable.
+to handle (requests, errors) | manejar, procesar | The server handles 1,000 requests per second.
+to fetch | traer, obtener (datos) | The component fetches data on load.
+to store | almacenar | We store files in S3.
+to retrieve | recuperar, obtener | Retrieve the user by ID.
+to parse | analizar / interpretar (texto, JSON) | Parse the JSON response.
+to render | renderizar, dibujar en pantalla | The list renders 50 items.
+to trigger | disparar, desencadenar | A push to main triggers the pipeline.
+to run | ejecutar | Run the tests before pushing.
+to wrap | envolver | Wrap the call in a try/catch.
+to override | sobrescribir | Override the default config.
+to deprecate | marcar como obsoleto | This method is deprecated.
+deprecated | obsoleto (aún existe, pero no se recomienda) | Don't use deprecated APIs.
+backward compatible | compatible con versiones anteriores | The change is backward compatible.
+breaking change | cambio que rompe la compatibilidad | Version 3 has breaking changes.
+to merge | fusionar | Merge your branch into main.
+merge conflict | conflicto al fusionar | I had to resolve a merge conflict.
+pull request (PR) | solicitud de incorporar cambios | Open a PR when you're done.
+code review | revisión de código | Code reviews help catch bugs early.
+to approve | aprobar | Two people approved my PR.
+nitpick (nit) | comentario menor, detalle | Nit: rename this variable.
+to address (comments) | atender (comentarios) | I addressed all the review comments.
+to ping someone | escribirle / avisarle a alguien | Ping me when the build passes.
+to pair (pair programming) | programar de a dos | Let's pair on this bug.
+to onboard | incorporar (a alguien nuevo) | I'm onboarding a new developer.
+on-call | de guardia | I'm on-call this weekend.
+incident | incidente | We wrote a post-mortem for the incident.
+post-mortem | análisis posterior a un incidente | The post-mortem is blameless.
+root cause | causa raíz | We found the root cause of the outage.
+staging | entorno de pruebas previo a producción | Test it on staging first.
+production (prod) | producción (entorno real con usuarios) | Never test in prod!
+environment | entorno | We have three environments: dev, staging and prod.
+to roll out a fix | publicar un arreglo | We're rolling out a fix right now.
+under the hood | por dentro, internamente | Under the hood, it uses WebSockets.
+out of the box | listo para usar, sin configurar | It works out of the box.
+boilerplate | código repetitivo / plantilla base | Use a template to avoid boilerplate.
+straightforward | sencillo, directo | The fix is pretty straightforward.
+cumbersome | engorroso | The old process was cumbersome.
+seamless | fluido, sin interrupciones | We want a seamless user experience.
+robust | robusto | Error handling makes the code robust.
+flaky (test) | inestable (a veces pasa, a veces falla) | That test is flaky, rerun it.

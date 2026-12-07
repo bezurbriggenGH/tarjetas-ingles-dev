@@ -1,0 +1,56 @@
+# Phrasal verbs muy usados en el trabajo (y en tech)
+# Formato: FRENTE | RESPUESTA | EJEMPLO
+
+to set up | configurar, armar | I set up the development environment.
+to figure out | descubrir, resolver, entender | I need to figure out why the build fails.
+to look into | investigar, revisar | I'll look into that bug this afternoon.
+to come up with | ocurrírsele, proponer (una idea) | She came up with a better solution.
+to roll out | lanzar / desplegar (gradualmente) | We'll roll out the feature to 10% of users.
+to roll back | revertir (a una versión anterior) | We had to roll back the last deploy.
+to break down | dividir en partes / descomponerse | Let's break down this task into smaller tickets.
+to carry out | llevar a cabo | We carried out a security audit.
+to catch up | ponerse al día | Let's catch up after the meeting.
+to check in | reportarse, ver cómo va algo | I just wanted to check in on the PR.
+to keep up with | mantenerse al día con | It's hard to keep up with new frameworks.
+to run into | toparse con (un problema) | We ran into a memory leak.
+to run out of | quedarse sin | The server ran out of memory.
+to deal with | lidiar con, ocuparse de | I'll deal with the client's request.
+to point out | señalar, remarcar | Thanks for pointing out that typo.
+to bring up | sacar un tema, mencionar | I'll bring it up in the retro.
+to follow up on | dar seguimiento a | I'll follow up on this tomorrow.
+to get back to (someone) | responderle más tarde a alguien | Let me get back to you on that.
+to hand over | entregar, traspasar | I handed over the project before my vacation.
+to take over | hacerse cargo de | Can you take over the deployment?
+to pick up | retomar, tomar (una tarea) | I'll pick up the next ticket.
+to wrap up | terminar, cerrar | Let's wrap up the meeting.
+to sort out | resolver, ordenar | We sorted out the permissions issue.
+to back up | hacer una copia de seguridad / respaldar | Always back up the database before migrating.
+to clean up | limpiar, ordenar (código) | I cleaned up some unused functions.
+to scale up / scale down | escalar hacia arriba / hacia abajo | We scale up during Black Friday.
+to spin up | levantar (un servidor, contenedor) | Spin up a new instance for testing.
+to shut down | apagar, cerrar | They shut down the old service.
+to log in / log out | iniciar sesión / cerrar sesión | I can't log in to the staging server.
+to sign up | registrarse | Users sign up with email or Google.
+to opt in / opt out | aceptar / no participar | Users can opt out of analytics.
+to fill in / fill out | completar (un formulario) | Please fill out this form.
+to go over | repasar, revisar | Let's go over the requirements again.
+to put off | posponer | Don't put off writing tests.
+to call off | cancelar | They called off the release.
+to push back | retrasar / oponerse a algo | The launch was pushed back a week. / He pushed back on the deadline.
+to move forward with | avanzar con | Let's move forward with option B.
+to stick to | atenerse a | Let's stick to the plan.
+to end up | terminar (haciendo / en algo) | We ended up rewriting the whole module.
+to find out | averiguar, enterarse | I found out the API was deprecated.
+to fall behind | atrasarse | We're falling behind schedule.
+to work out | funcionar, resolverse / calcular | It didn't work out. / Let's work out the costs.
+to give up | rendirse, abandonar | Don't give up on learning English.
+to run through | repasar rápido | Let me run through the demo once.
+to narrow down | acotar | We narrowed down the bug to the auth module.
+to phase out | eliminar gradualmente | We're phasing out the legacy API.
+to boil down to | reducirse a, en el fondo ser | It boils down to a caching problem.
+to lay out | exponer, plantear | Let me lay out the plan.
+to step up | dar un paso al frente, asumir más | She stepped up when the lead left.
+to look up | buscar (información) | Look it up in the docs.
+to turn out | resultar | It turned out to be a DNS issue.
+to hold on | esperar un momento | Hold on, I'm sharing my screen.
+to drop off | desconectarse / irse de una llamada | Sorry, I have to drop off early.

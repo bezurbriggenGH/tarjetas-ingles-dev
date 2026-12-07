@@ -1,0 +1,56 @@
+# Falsos amigos y errores típicos de hispanohablantes
+# Formato: FRENTE | RESPUESTA | EJEMPLO / NOTA
+
+actually | en realidad (NO "actualmente") | Actually, I prefer Python. → Actualmente = currently.
+currently | actualmente | I'm currently learning Go.
+eventually | finalmente, con el tiempo (NO "eventualmente") | Eventually, we migrated everything.
+assist | ayudar (NO "asistir" a un lugar) | Asistir a una reunión = attend a meeting.
+to attend | asistir (a un evento) | I attended a tech conference.
+library | biblioteca (de código), NO "librería" | Librería (tienda) = bookstore.
+to realize | darse cuenta (NO "realizar") | I realized the bug was in the cache. → Realizar = carry out.
+sensible | sensato (NO "sensible") | That's a sensible approach. → Sensible = sensitive.
+sensitive | sensible, delicado | Sensitive data must be encrypted.
+to pretend | fingir (NO "pretender") | He pretended to understand. → Pretender = intend / expect.
+to intend | tener la intención | I intend to apply next month.
+career | carrera profesional (NO carrera universitaria) | Carrera universitaria = degree.
+degree | título universitario / carrera | I have a degree in Computer Science.
+college / university | universidad / facultad |
+to support | apoyar / dar soporte (NO "soportar" = tolerar) | Soportar = to put up with / to stand.
+to put up with | tolerar, aguantar | I can't put up with slow builds.
+argument | discusión, pelea / argumento lógico | They had an argument about tabs vs spaces.
+discussion | conversación, debate (no pelea) | We had a good discussion about the design.
+exit | salida (NO "éxito") | Éxito = success.
+success | éxito | The launch was a success.
+embarrassed | avergonzado (NO "embarazada") | Embarazada = pregnant.
+fabric | tela (NO "fábrica") | Fábrica = factory.
+lecture | clase / conferencia (NO "lectura") | Lectura = reading.
+record | registro / grabación (NO "recordar") | Recordar = remember / remind.
+to remind | recordarle algo a alguien | Remind me to send the report.
+to remember | acordarse | I don't remember the password.
+to expect | esperar (que pase algo) | I expect an answer by Friday.
+to wait | esperar (aguardar) | Please wait a moment.
+to hope | esperar (desear) | I hope I get the job.
+to borrow | pedir prestado | Can I borrow your charger?
+to lend | prestar | Can you lend me your charger?
+to make vs to do | make = crear/producir; do = realizar tareas | make a decision, make a mistake / do your homework, do a task
+to make a decision | tomar una decisión (NO "take a decision" en inglés US) |
+to make a mistake | cometer un error (NO "do a mistake") |
+to do a favor | hacer un favor |
+to take a break | tomar un descanso |
+I agree. | Estoy de acuerdo. (NO "I am agree") |
+It depends on... | Depende de... (NO "depends of") | It depends on the budget.
+I'm interested in... | Me interesa... (NO "interested on") | I'm interested in backend development.
+I'm looking forward to + -ing | Espero con ganas... (va con -ing) | I'm looking forward to working with you.
+I have been working here for 2 years. | Trabajo acá desde hace 2 años. (NO "I work here since 2 years") | for = duración; since = desde un punto.
+since vs for | since 2022 (desde) / for 3 years (durante) |
+people is / people are | people ARE (es plural) | People are excited about the release.
+information | información (incontable: NO "informations") | I need more information.
+advice | consejo(s) (incontable: NO "advices") | Can you give me some advice?
+feedback | devolución (incontable: NO "feedbacks") | Thanks for the feedback.
+software / hardware | incontables (NO "softwares") | We use a lot of software.
+explain to me | explicame (NO "explain me") | Can you explain it to me?
+said vs told | said something / told SOMEONE something | She told me the API was down. She said the API was down.
+How do you say... in English? | ¿Cómo se dice... en inglés? |
+What does ... mean? | ¿Qué significa...? (NO "What means...?") | What does "flaky" mean?
+I'm used to + -ing | estoy acostumbrado a... | I'm used to working remotely.
+I used to + verbo | solía... | I used to work in sales.

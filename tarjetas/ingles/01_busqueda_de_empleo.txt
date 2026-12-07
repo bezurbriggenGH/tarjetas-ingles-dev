@@ -1,0 +1,58 @@
+# Formato: FRENTE | RESPUESTA | EJEMPLO (opcional)
+# Las líneas que empiezan con # se ignoran. Podés agregar, editar o borrar libremente.
+
+job opening | vacante, puesto disponible | We have a job opening for a backend developer.
+hiring manager | responsable de la contratación (el futuro jefe) | The hiring manager will join the second interview.
+recruiter | reclutador/a | A recruiter reached out to me on LinkedIn.
+to reach out | contactar, escribirle a alguien | Feel free to reach out if you have any questions.
+to apply for a job | postularse a un trabajo | I applied for three positions this week.
+applicant / candidate | postulante / candidato | Over 200 applicants applied for the role.
+resume (US) / CV (UK) | currículum | Please send us your resume in PDF format.
+cover letter | carta de presentación | A short cover letter can make a difference.
+job posting / job listing | aviso de empleo | The job posting says three years of experience.
+requirements | requisitos | Do you meet all the requirements?
+nice to have | deseable (no obligatorio) | Docker experience is a nice to have.
+must-have | indispensable | English fluency is a must-have for this role.
+entry-level | nivel inicial (sin experiencia previa) | This is an entry-level position.
+junior / mid-level / senior | junior / semi-senior / senior | They're looking for a mid-level engineer.
+full-time / part-time | jornada completa / media jornada | Is the position full-time?
+remote / hybrid / on-site | remoto / híbrido / presencial | The role is fully remote within LATAM.
+contractor | trabajador independiente / contratista | I work as a contractor for a US company.
+salary expectations | pretensión salarial | What are your salary expectations?
+compensation package | paquete de compensación (sueldo + beneficios) | The compensation package includes stock options.
+benefits | beneficios | Health insurance is one of the benefits.
+paid time off (PTO) | vacaciones pagas / días libres pagos | We offer 20 days of PTO per year.
+take-home assignment | ejercicio técnico para hacer en casa | They sent me a take-home assignment.
+coding challenge | desafío de programación | The first step is a 60-minute coding challenge.
+technical interview | entrevista técnica | I have a technical interview tomorrow.
+behavioral interview | entrevista conductual (sobre experiencias pasadas) | Prepare STAR stories for the behavioral interview.
+screening call | llamada inicial de filtro | The recruiter scheduled a 20-minute screening call.
+job offer | oferta de trabajo | I received a job offer yesterday!
+to negotiate | negociar | Always try to negotiate your first offer.
+to turn down an offer | rechazar una oferta | I had to turn down the offer.
+notice period | período de preaviso | My notice period is two weeks.
+onboarding | proceso de incorporación | Onboarding takes about two weeks.
+probation period | período de prueba | There's a three-month probation period.
+to get hired | ser contratado | She got hired after four interviews.
+to be laid off | ser despedido (por recorte) | Many engineers were laid off this year.
+to be fired | ser despedido (por causa) | He was fired for missing deadlines.
+to quit | renunciar | I quit my job to focus on programming.
+layoffs | despidos masivos | The company announced layoffs.
+background check | verificación de antecedentes | The offer depends on a background check.
+references | referencias laborales | Can you provide two professional references?
+referral | recomendación interna | I got the interview through a referral.
+portfolio | portfolio (muestra de trabajos) | Add your best projects to your portfolio.
+track record | historial comprobable | She has a proven track record of shipping products.
+hands-on experience | experiencia práctica | I have hands-on experience with React.
+skill set | conjunto de habilidades | My skill set includes Node.js and SQL.
+soft skills | habilidades blandas | Communication is the most important soft skill.
+self-taught | autodidacta | I'm a self-taught developer.
+bootcamp | curso intensivo | I learned web development in a bootcamp.
+career change / career switch | cambio de carrera | I'm making a career switch into tech.
+to stand out | destacarse | A good portfolio helps you stand out.
+to follow up | hacer seguimiento | I'll follow up with the recruiter on Friday.
+time zone overlap | horas en común entre husos horarios | We need at least four hours of time zone overlap.
+availability | disponibilidad | What's your availability for a call next week?
+start date | fecha de inicio | When is your earliest start date?
+job title | nombre del puesto | My current job title is Support Engineer.
+tech stack | conjunto de tecnologías que usa un equipo | Our tech stack is TypeScript, Postgres and AWS.

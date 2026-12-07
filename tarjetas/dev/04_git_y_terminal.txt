@@ -1,0 +1,53 @@
+# Git y terminal
+# Formato: FRENTE | RESPUESTA | DETALLE
+
+git init | Crea un repositorio nuevo |
+git clone <url> | Copia un repositorio remoto en tu máquina |
+git status | Muestra los archivos modificados, en stage y sin seguimiento |
+git add <archivo> | Agrega cambios al área de preparación (staging) |
+git commit -m "msg" | Guarda una foto de los cambios en stage en el historial |
+git push | Sube tus commits al repositorio remoto |
+git pull | Trae y fusiona los cambios remotos (fetch + merge) |
+git fetch | Descarga los cambios remotos sin fusionarlos |
+git branch | Lista las ramas. git branch <nombre> crea una nueva. |
+git switch -c <rama> | Crea una rama y se cambia a ella | Equivalente moderno de git checkout -b.
+git merge <rama> | Fusiona otra rama en la actual |
+git rebase <rama> | Reaplica tus commits encima de otra rama: historial lineal | No hagas rebase de ramas compartidas que ya subiste.
+merge vs rebase | Merge conserva la historia real con un commit de merge. Rebase la reescribe para que sea lineal. |
+git stash | Guarda temporalmente cambios sin commitear. git stash pop los recupera. |
+git log --oneline | Historial resumido, una línea por commit |
+git diff | Muestra las diferencias que todavía no están en stage. Con --staged, las que sí. |
+git reset --soft HEAD~1 | Deshace el último commit y deja los cambios en stage |
+git reset --hard | Descarta los cambios locales. ¡Destructivo! |
+git revert <commit> | Crea un commit nuevo que deshace otro | Seguro para ramas compartidas.
+git cherry-pick <commit> | Aplica un commit puntual en la rama actual |
+git blame <archivo> | Muestra quién modificó cada línea y en qué commit |
+git bisect | Búsqueda binaria en el historial para encontrar el commit que introdujo un bug |
+.gitignore | Archivo con los patrones que Git no debe seguir | node_modules/, .env, dist/
+HEAD | Puntero al commit o rama actual |
+origin | Nombre por defecto del repositorio remoto |
+main / master | Rama principal |
+Feature branch | Rama para desarrollar una funcionalidad aislada |
+Git Flow vs trunk-based | Git Flow: ramas develop, release y hotfix. Trunk-based: ramas cortas que se integran seguido a main. |
+Conventional Commits | Convención para mensajes de commit: feat:, fix:, docs:, refactor:, test:, chore: | feat(auth): add Google login
+Squash | Combinar varios commits en uno |
+Fork | Copia de un repositorio en tu cuenta para contribuir sin permisos de escritura |
+Tag | Marca un commit específico, típicamente una versión. | git tag v1.2.0
+Semantic Versioning | MAJOR.MINOR.PATCH | MAJOR: cambios incompatibles. MINOR: funcionalidad nueva compatible. PATCH: arreglos.
+ls / dir | Listar archivos (Linux/Mac / Windows cmd) |
+cd | Cambiar de directorio |
+pwd | Mostrar el directorio actual |
+mkdir | Crear un directorio |
+rm -rf | Borrar recursivamente y sin confirmar. ¡Cuidado! |
+cp / mv | Copiar / mover o renombrar |
+cat | Mostrar el contenido de un archivo |
+grep | Buscar texto con patrones | grep -rn "TODO" src/
+chmod | Cambiar los permisos de un archivo | chmod +x script.sh
+sudo | Ejecutar un comando como superusuario |
+ssh | Conectarse de forma segura a otra máquina | ssh user@host
+Pipe en la terminal | Pasa la salida de un comando como entrada del siguiente (símbolo barra vertical) | cat log.txt, luego barra vertical, luego grep ERROR
+Variable de entorno | Valor de configuración del sistema o del proceso | PATH, NODE_ENV, DATABASE_URL
+PATH | Variable de entorno con las carpetas donde se buscan los ejecutables |
+.env | Archivo con variables de entorno locales. Nunca se sube al repo. |
+stdin / stdout / stderr | Entrada estándar / salida estándar / salida de errores |
+Exit code | Código de salida de un proceso: 0 = éxito, distinto de 0 = error |

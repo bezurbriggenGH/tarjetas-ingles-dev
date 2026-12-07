@@ -1,0 +1,69 @@
+# Web, HTTP y APIs
+# Formato: FRENTE | RESPUESTA | DETALLE
+
+GET | Verbo HTTP para obtener un recurso. Seguro e idempotente. | No debería modificar datos.
+POST | Verbo HTTP para crear un recurso o enviar datos. No es idempotente. |
+PUT | Verbo HTTP para reemplazar un recurso completo. Idempotente. |
+PATCH | Verbo HTTP para modificar parte de un recurso. |
+DELETE | Verbo HTTP para borrar un recurso. Idempotente. |
+HTTP 200 | OK |
+HTTP 201 | Created: recurso creado | Típico de un POST exitoso.
+HTTP 204 | No Content: éxito sin cuerpo de respuesta | Común en DELETE.
+HTTP 301 / 302 | Redirección permanente / temporal |
+HTTP 304 | Not Modified: usar la versión en caché |
+HTTP 400 | Bad Request: el request está mal formado |
+HTTP 401 | Unauthorized: falta autenticación o es inválida | Significa "no sé quién sos".
+HTTP 403 | Forbidden: autenticado, pero sin permiso | Significa "sé quién sos, pero no podés".
+HTTP 404 | Not Found: el recurso no existe |
+HTTP 409 | Conflict: choca con el estado actual | Ej: email ya registrado.
+HTTP 422 | Unprocessable Content: datos con formato válido pero inválidos semánticamente | Común en errores de validación.
+HTTP 429 | Too Many Requests: se superó el rate limit |
+HTTP 500 | Internal Server Error: error genérico del servidor |
+HTTP 502 | Bad Gateway: un proxy recibió una respuesta inválida del servidor de atrás |
+HTTP 503 | Service Unavailable: servidor caído o sobrecargado |
+HTTP 504 | Gateway Timeout: el servidor de atrás no respondió a tiempo |
+Familias de códigos HTTP | 1xx info · 2xx éxito · 3xx redirección · 4xx error del cliente · 5xx error del servidor |
+Headers HTTP | Metadatos del request o la respuesta. | Content-Type, Authorization, Cache-Control, Cookie.
+Content-Type | Header que indica el formato del cuerpo. | application/json, text/html, multipart/form-data.
+Authorization header | Header que lleva las credenciales. | Authorization: Bearer <token>
+Query params vs path params | Path: identifica el recurso (/users/42). Query: filtra u ordena (?page=2&sort=name). |
+Request body | Datos enviados en el cuerpo del request (POST, PUT, PATCH). |
+Stateless | Cada request trae toda la información necesaria; el servidor no guarda sesión. | Principio de REST.
+Cookie | Dato chico que el servidor guarda en el navegador y que este reenvía en cada request. | Flags: HttpOnly, Secure, SameSite.
+Session vs token | Sesión: estado guardado en el servidor con un id en una cookie. Token (JWT): el estado viaja firmado en el token. |
+Autenticación vs autorización | Autenticación: quién sos (login). Autorización: qué podés hacer (permisos). | AuthN vs AuthZ.
+Hashing de contraseñas | Guardar hash + salt con un algoritmo lento: bcrypt, scrypt, Argon2. Nunca en texto plano. |
+Hash vs cifrado | Hash: de una sola vía, irreversible. Cifrado: reversible con una clave. |
+Cifrado simétrico vs asimétrico | Simétrico: la misma clave cifra y descifra (AES). Asimétrico: par de claves pública/privada (RSA). |
+Rate limiting | Limitar la cantidad de requests por cliente en un período. |
+Paginación | Devolver resultados por partes. | Offset/limit (simple) o cursor (escala mejor).
+Versionado de API | Mantener compatibilidad con /v1, /v2 o con headers. |
+Webhook | El servidor te avisa con un HTTP POST a tu URL cuando ocurre un evento. | Lo contrario de hacer polling.
+Polling vs WebSocket | Polling: preguntar cada X tiempo. WebSocket: conexión bidireccional abierta y persistente. |
+Server-Sent Events (SSE) | El servidor envía eventos al cliente por una conexión HTTP abierta, en un solo sentido. |
+Caché | Guardar copias de datos para servirlos más rápido. | Navegador, CDN, Redis, etc.
+Cache invalidation | Decidir cuándo un dato en caché dejó de ser válido. | Uno de "los dos problemas difíciles" de la informática.
+TTL | Time To Live: tiempo de vida de un dato en caché o de un registro DNS. |
+Proxy vs reverse proxy | Proxy: actúa en nombre del cliente. Reverse proxy: está delante de los servidores (Nginx). |
+Load balancer | Reparte el tráfico entre varios servidores. | Round robin, least connections, etc.
+API Gateway | Punto de entrada único para varias APIs: ruteo, autenticación, rate limiting. |
+OpenAPI / Swagger | Especificación estándar para describir APIs REST. Swagger es el nombre original y sus herramientas. |
+Postman | Herramienta para probar APIs. |
+curl | Herramienta de línea de comandos para hacer requests HTTP. | curl -X POST -H "Content-Type: application/json" -d '{"a":1}' URL
+Origen (origin) | Protocolo + dominio + puerto. | https://app.com:443
+Same-origin policy | El navegador restringe qué puede leer un script de otro origen. CORS permite relajarlo. |
+Preflight request | Request OPTIONS que envía el navegador antes de ciertos requests cross-origin. |
+localStorage vs sessionStorage | localStorage persiste entre sesiones. sessionStorage dura mientras esté abierta la pestaña. | No guardes datos sensibles en ninguno de los dos.
+Responsive design | Diseño que se adapta a distintos tamaños de pantalla. | Media queries, flexbox, grid.
+Flexbox vs Grid | Flexbox: layout en una dimensión. Grid: layout en dos dimensiones. |
+Virtual DOM | Representación en memoria del DOM. React compara versiones y aplica solo las diferencias. |
+Component (React) | Pieza de UI reutilizable que recibe props y puede tener estado. |
+Props vs state | Props: datos que vienen del padre (solo lectura). State: datos internos que cambian. |
+useEffect | Hook de React para efectos secundarios (fetch, suscripciones) después de renderizar. |
+Hydration | Cuando el JS del cliente "activa" un HTML que vino renderizado del servidor. |
+Bundler | Junta y optimiza los archivos JS/CSS para producción. | Vite, webpack, esbuild.
+Transpilar | Convertir código de un lenguaje o versión a otro de nivel similar. | TypeScript → JavaScript.
+Minificación | Reducir el tamaño del código quitando espacios y acortando nombres. |
+Tree shaking | Eliminar del bundle el código que no se usa. |
+Lazy loading | Cargar recursos recién cuando hacen falta. |
+Middleware | Función que se ejecuta entre el request y el handler final. | Logging, autenticación, parseo del body.

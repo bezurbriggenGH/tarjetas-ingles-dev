@@ -1,0 +1,49 @@
+# Testing, DevOps y cloud
+# Formato: FRENTE | RESPUESTA | DETALLE
+
+Unit test | Prueba una unidad chica (función o clase) aislada |
+Integration test | Prueba que varios componentes funcionen juntos | Ej: API + base de datos.
+End-to-end test | Prueba un flujo completo como lo haría el usuario |
+Pirámide de testing | Muchos unit tests, menos de integración y pocos E2E |
+Mock | Objeto falso que simula una dependencia y verifica cómo se lo llamó |
+Stub | Reemplazo que devuelve respuestas fijas, sin verificar llamadas |
+Test coverage | Porcentaje de código ejecutado por los tests | Mucho coverage no garantiza buenos tests.
+Regression test | Verifica que algo que ya funcionaba siga funcionando |
+Smoke test | Prueba rápida de que lo esencial funciona después de desplegar |
+Arrange-Act-Assert | Estructura de un test: preparar, ejecutar, verificar |
+Jest / Vitest | Frameworks de testing para JavaScript y TypeScript |
+pytest | Framework de testing para Python |
+JUnit | Framework de testing para Java |
+Docker | Empaqueta una app con sus dependencias en contenedores |
+Imagen vs contenedor | Imagen: plantilla inmutable. Contenedor: una instancia en ejecución de esa imagen. |
+Dockerfile | Receta para construir una imagen | FROM, COPY, RUN, CMD
+Docker Compose | Define y levanta varios contenedores juntos con un YAML | App + base de datos + Redis.
+Contenedor vs VM | El contenedor comparte el kernel del host (liviano). La VM emula un sistema operativo completo (pesado). |
+Kubernetes | Orquesta contenedores: despliegue, escalado, reinicio automático y balanceo |
+Pod | Unidad mínima de Kubernetes: uno o más contenedores que comparten red y almacenamiento |
+Pipeline CI/CD | Secuencia automatizada: build → test → deploy | GitHub Actions, GitLab CI, Jenkins.
+GitHub Actions | Sistema de CI/CD integrado en GitHub, configurado con archivos YAML |
+Artifact | Resultado de un build: binario, imagen, paquete |
+Terraform | Herramienta de infraestructura como código, multi-nube |
+EC2 | Servidores virtuales de AWS |
+S3 | Almacenamiento de objetos (archivos) de AWS |
+Lambda | Funciones serverless de AWS |
+RDS | Bases de datos relacionales administradas de AWS |
+IAM | Identity and Access Management: usuarios, roles y permisos en la nube |
+Principio de mínimo privilegio | Dar solo los permisos estrictamente necesarios |
+Región / zona de disponibilidad | Región: ubicación geográfica. AZ: datacenter aislado dentro de una región. |
+Autoscaling | Agregar o quitar instancias automáticamente según la carga |
+Nginx | Servidor web y reverse proxy |
+Linux | Sistema operativo dominante en servidores | Ubuntu, Debian, Alpine (contenedores).
+Monitoring | Vigilar métricas y alertar | Prometheus + Grafana, Datadog.
+Secrets management | Guardar credenciales de forma segura, fuera del código | Vault, AWS Secrets Manager.
+DevOps | Cultura y prácticas que unen desarrollo y operaciones para entregar rápido y de forma confiable |
+Agile | Enfoque iterativo: entregas frecuentes, feedback y adaptación |
+Scrum | Marco ágil con sprints, roles (PO, Scrum Master, equipo) y ceremonias |
+Sprint | Iteración de duración fija, típicamente de 1 a 4 semanas |
+Kanban | Flujo continuo con tablero y límite de trabajo en curso (WIP limit) |
+User story | Requisito desde la mirada del usuario | Como <usuario> quiero <acción> para <beneficio>.
+Story points | Estimación relativa de esfuerzo y complejidad, no de horas |
+Definition of Done | Criterios acordados para considerar terminada una tarea |
+Backlog | Lista priorizada de trabajo pendiente |
+Product Owner | Responsable de priorizar el backlog y maximizar el valor del producto |

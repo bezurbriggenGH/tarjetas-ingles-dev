@@ -1,0 +1,40 @@
+# Algoritmos y estructuras de datos (entrevistas técnicas)
+# Formato: FRENTE | RESPUESTA | DETALLE
+
+O(1) | Tiempo constante | Acceso a un array por índice; búsqueda en un hash map (promedio).
+O(log n) | Tiempo logarítmico | Búsqueda binaria; operaciones en un árbol balanceado.
+O(n) | Tiempo lineal | Recorrer una lista una vez.
+O(n log n) | Linealítmico | Ordenamientos eficientes: merge sort, heap sort, quicksort (promedio).
+O(n²) | Cuadrático | Dos bucles anidados sobre la misma entrada. Bubble sort.
+O(2ⁿ) | Exponencial | Fibonacci recursivo ingenuo; generar todos los subconjuntos.
+Complejidad espacial | Cuánta memoria extra usa un algoritmo según el tamaño de la entrada |
+Array | Elementos contiguos en memoria. Acceso O(1); insertar o borrar en el medio, O(n). |
+Linked list | Nodos enlazados por punteros. Insertar o borrar O(1) si tenés el nodo; acceder por índice, O(n). |
+Stack (pila) | LIFO: el último que entra es el primero que sale | push / pop. Undo, llamadas a funciones.
+Queue (cola) | FIFO: el primero que entra es el primero que sale | enqueue / dequeue. Tareas en espera, BFS.
+Hash map / diccionario | Clave → valor. Búsqueda, inserción y borrado O(1) en promedio | Peor caso O(n) con muchas colisiones.
+Set | Colección sin duplicados. Pertenencia O(1) en promedio (si se implementa con hash) |
+Árbol binario | Cada nodo tiene como máximo dos hijos |
+BST (árbol binario de búsqueda) | Izquierda < nodo < derecha. Operaciones O(log n) si está balanceado; O(n) si se degenera. |
+Heap | Árbol donde el padre es siempre ≤ (min-heap) o ≥ (max-heap) que sus hijos | Ver el mínimo/máximo O(1); insertar o extraer O(log n). Colas de prioridad.
+Trie | Árbol de prefijos para strings | Autocompletado.
+Grafo | Nodos (vértices) conectados por aristas. Pueden ser dirigidos o no, con pesos o sin pesos. | Redes sociales, mapas, dependencias.
+BFS | Breadth-First Search: recorre por niveles usando una cola | Camino más corto en grafos sin pesos.
+DFS | Depth-First Search: recorre en profundidad usando una pila o recursión | Detectar ciclos, orden topológico.
+Dijkstra | Camino más corto desde un origen en grafos con pesos no negativos |
+Búsqueda binaria | Buscar en un array ORDENADO partiéndolo a la mitad en cada paso. O(log n). |
+Two pointers | Técnica con dos índices que avanzan sobre el array (desde los extremos o a distinta velocidad) | Ej: two sum en un array ordenado.
+Sliding window | Técnica con una ventana que se desliza para procesar subarrays contiguos en O(n) |
+Programación dinámica | Resolver subproblemas superpuestos una sola vez y guardar sus resultados | Memoization (top-down) o tabulación (bottom-up).
+Greedy | En cada paso elige la opción localmente óptima | No siempre da la solución óptima global.
+Divide and conquer | Dividir el problema, resolver las partes y combinarlas | Merge sort, quicksort.
+Backtracking | Probar opciones y retroceder cuando una no sirve | Sudoku, permutaciones, N reinas.
+Merge sort | Divide y fusiona. O(n log n) siempre. Estable. Usa O(n) de memoria extra. |
+Quicksort | Elige un pivote y particiona. O(n log n) promedio, O(n²) peor caso. In-place. |
+Ordenamiento estable | Mantiene el orden relativo de los elementos iguales |
+Two Sum (problema clásico) | Encontrar dos números que sumen un objetivo | Con un hash map: O(n) en tiempo y espacio.
+Detectar un ciclo en una linked list | Algoritmo de Floyd (tortuga y liebre): dos punteros a distinta velocidad |
+Invertir una linked list | Recorrer cambiando punteros: prev, curr, next. O(n) en tiempo, O(1) en espacio. |
+Paréntesis balanceados | Usar una pila: apilar las aperturas y verificar cada cierre |
+Hash collision | Dos claves con el mismo hash | Se resuelve con chaining o con open addressing.
+Amortizado | Costo promedio por operación a lo largo de muchas operaciones | Agregar a un array dinámico es O(1) amortizado.

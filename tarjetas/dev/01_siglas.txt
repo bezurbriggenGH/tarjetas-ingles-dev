@@ -1,0 +1,89 @@
+# Siglas y acrónimos del mundo del software
+# Formato: FRENTE | RESPUESTA | DETALLE (opcional)
+
+API | Application Programming Interface | Contrato que define cómo un programa puede usar las funciones o datos de otro.
+REST | REpresentational State Transfer | Estilo de API sobre HTTP: recursos con URLs y verbos GET/POST/PUT/PATCH/DELETE.
+HTTP | HyperText Transfer Protocol | Protocolo de pedido/respuesta de la web.
+HTTPS | HTTP Secure | HTTP cifrado con TLS.
+TLS / SSL | Transport Layer Security / Secure Sockets Layer | Cifrado de conexiones. SSL es el nombre viejo (obsoleto).
+URL | Uniform Resource Locator | Dirección de un recurso: protocolo://dominio/ruta?query#fragmento
+URI | Uniform Resource Identifier | Identificador de un recurso. Toda URL es una URI.
+DNS | Domain Name System | Traduce nombres de dominio (google.com) a direcciones IP.
+IP | Internet Protocol | Protocolo de direccionamiento de red. IPv4 (32 bits) e IPv6 (128 bits).
+TCP | Transmission Control Protocol | Conexión confiable y ordenada. Base de HTTP/1 y HTTP/2.
+UDP | User Datagram Protocol | Sin conexión ni garantías de entrega, pero rápido. Video, juegos, DNS.
+JSON | JavaScript Object Notation | Formato de texto para datos: objetos {}, arrays [], strings, números, booleanos, null.
+XML | eXtensible Markup Language | Formato de datos con etiquetas. Común en sistemas viejos y SOAP.
+YAML | YAML Ain't Markup Language | Formato de configuración basado en indentación (Docker Compose, Kubernetes, CI).
+HTML | HyperText Markup Language | Estructura de las páginas web.
+CSS | Cascading Style Sheets | Estilos visuales de las páginas web.
+DOM | Document Object Model | Árbol de nodos que representa un documento HTML en el navegador.
+SQL | Structured Query Language | Lenguaje para consultar bases de datos relacionales.
+NoSQL | Not only SQL | Bases no relacionales: documentos (MongoDB), clave-valor (Redis), grafos, columnas.
+ORM | Object-Relational Mapping | Mapea tablas a objetos del código. Ej: Prisma, Hibernate, Entity Framework, SQLAlchemy.
+CRUD | Create, Read, Update, Delete | Las 4 operaciones básicas sobre datos.
+ACID | Atomicity, Consistency, Isolation, Durability | Garantías de las transacciones en bases relacionales.
+CI | Continuous Integration | Integrar cambios seguido y verificarlos automáticamente (build + tests).
+CD | Continuous Delivery / Continuous Deployment | Delivery: siempre listo para publicar. Deployment: se publica automáticamente.
+SDK | Software Development Kit | Conjunto de herramientas y librerías para desarrollar sobre una plataforma.
+IDE | Integrated Development Environment | Editor con herramientas integradas: VS Code, IntelliJ, Visual Studio.
+CLI | Command Line Interface | Programa que se usa desde la terminal.
+GUI | Graphical User Interface | Interfaz gráfica.
+UI / UX | User Interface / User Experience | UI: cómo se ve. UX: cómo se siente usarlo.
+OOP | Object-Oriented Programming | Programación orientada a objetos: clases, objetos, herencia, encapsulamiento, polimorfismo.
+FP | Functional Programming | Programación funcional: funciones puras, inmutabilidad, funciones de orden superior.
+SOLID | Single responsibility, Open/closed, Liskov substitution, Interface segregation, Dependency inversion | 5 principios de diseño orientado a objetos.
+DRY | Don't Repeat Yourself | Evitar duplicar conocimiento o lógica.
+KISS | Keep It Simple, Stupid | Preferir la solución más simple que funcione.
+YAGNI | You Aren't Gonna Need It | No construir algo hasta que haga falta de verdad.
+MVC | Model-View-Controller | Patrón que separa datos (Model), presentación (View) y lógica de entrada (Controller).
+MVP | Minimum Viable Product | Versión mínima de un producto que ya aporta valor y permite aprender.
+SPA | Single Page Application | App web que carga una vez y actualiza la vista con JavaScript (React, Vue, Angular).
+SSR | Server-Side Rendering | El HTML se genera en el servidor en cada request. Mejor SEO y primera carga.
+SSG | Static Site Generation | El HTML se genera en tiempo de build.
+CSR | Client-Side Rendering | El HTML se arma en el navegador con JavaScript.
+SEO | Search Engine Optimization | Optimizar un sitio para aparecer en buscadores.
+CDN | Content Delivery Network | Red de servidores distribuidos que sirve contenido desde el más cercano al usuario.
+VM | Virtual Machine | Máquina virtual: emula una computadora completa con su propio sistema operativo.
+OS | Operating System | Sistema operativo.
+CPU / GPU | Central / Graphics Processing Unit | Procesador general / procesador gráfico (muy paralelo).
+RAM | Random Access Memory | Memoria volátil de trabajo.
+AWS / GCP | Amazon Web Services / Google Cloud Platform | Proveedores de nube, junto con Azure de Microsoft.
+IaaS / PaaS / SaaS | Infrastructure / Platform / Software as a Service | IaaS: máquinas (EC2). PaaS: plataforma (Heroku). SaaS: producto listo (Gmail).
+IaC | Infrastructure as Code | Definir infraestructura en archivos versionados: Terraform, CloudFormation, Pulumi.
+K8s | Kubernetes | Orquestador de contenedores. "K8s" = K + 8 letras + s.
+JWT | JSON Web Token | Token firmado con header.payload.signature. Se usa para autenticación sin estado.
+OAuth | Open Authorization | Protocolo de autorización delegada ("Iniciar sesión con Google" usa OAuth 2.0 + OpenID Connect).
+SSO | Single Sign-On | Un único inicio de sesión para varias aplicaciones.
+2FA / MFA | Two-Factor / Multi-Factor Authentication | Autenticación con más de un factor (contraseña + código).
+CORS | Cross-Origin Resource Sharing | Mecanismo del navegador que controla requests a otro origen (dominio, puerto o protocolo distinto).
+XSS | Cross-Site Scripting | Ataque que inyecta JavaScript malicioso en una página. Se previene escapando la salida.
+CSRF | Cross-Site Request Forgery | Ataque que hace que el navegador de la víctima envíe un request autenticado sin que lo sepa.
+SQLi | SQL Injection | Inyectar SQL a través de una entrada. Se previene con consultas parametrizadas.
+OWASP | Open Worldwide Application Security Project | Organización conocida por el "OWASP Top 10" de riesgos de seguridad web.
+TDD | Test-Driven Development | Escribir el test primero: rojo → verde → refactor.
+BDD | Behavior-Driven Development | Tests escritos como comportamiento: Given / When / Then.
+DDD | Domain-Driven Design | Diseñar el software alrededor del dominio del negocio y su lenguaje.
+E2E | End-to-End (testing) | Tests que prueban el sistema completo como un usuario (Cypress, Playwright).
+QA | Quality Assurance | Aseguramiento de la calidad.
+PR / MR | Pull Request / Merge Request | Pedido para incorporar cambios de una rama (GitHub / GitLab).
+VCS | Version Control System | Sistema de control de versiones: Git, Mercurial, SVN.
+WSL | Windows Subsystem for Linux | Correr Linux dentro de Windows.
+npm | Node Package Manager | Gestor de paquetes de Node.js.
+JVM | Java Virtual Machine | Máquina virtual que ejecuta bytecode de Java, Kotlin, Scala.
+JIT | Just-In-Time compilation | Compila el código mientras el programa se ejecuta.
+GC | Garbage Collector | Libera automáticamente la memoria que ya no se usa.
+WASM | WebAssembly | Formato binario que corre en el navegador a velocidad casi nativa.
+RPC / gRPC | Remote Procedure Call / gRPC de Google | Llamar funciones remotas como si fueran locales. gRPC usa HTTP/2 y Protocol Buffers.
+GraphQL | Graph Query Language (de APIs) | Lenguaje de consultas para APIs: el cliente pide exactamente los campos que necesita.
+SOAP | Simple Object Access Protocol | Protocolo de APIs basado en XML. Viejo, todavía común en bancos.
+SLA | Service Level Agreement | Acuerdo de nivel de servicio. Ej: 99,9% de disponibilidad.
+SLO / SLI | Service Level Objective / Indicator | SLI: la métrica medida. SLO: el objetivo interno para esa métrica.
+SRE | Site Reliability Engineering | Disciplina de Google que aplica ingeniería de software a la operación de sistemas.
+RBAC | Role-Based Access Control | Permisos asignados por rol.
+LLM | Large Language Model | Modelo de lenguaje grande (GPT, Claude, Gemini).
+RAG | Retrieval-Augmented Generation | Darle a un LLM documentos relevantes recuperados antes de que responda.
+CMS | Content Management System | Sistema para gestionar contenido: WordPress, Strapi, Contentful.
+UUID | Universally Unique Identifier | Identificador de 128 bits prácticamente único.
+UTC | Coordinated Universal Time | Hora universal. Guardá las fechas en UTC.
+regex | Regular Expression | Patrón para buscar texto. Ej: ^\d{3}$ = exactamente 3 dígitos.

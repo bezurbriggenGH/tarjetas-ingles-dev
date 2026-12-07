@@ -1,0 +1,6 @@
+# Binario compilado (se genera con build.ps1)
+*.exe
+*.pdb
+
+# Configuración local (posiciones de las tarjetas, preferencias)
+config.ini

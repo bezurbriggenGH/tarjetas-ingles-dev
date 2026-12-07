@@ -1,0 +1,44 @@
+# Arquitectura, patrones de diseño y system design
+# Formato: FRENTE | RESPUESTA | DETALLE
+
+Monolito | Toda la aplicación en un único despliegue | Simple al principio. No es "malo" por defecto.
+Microservicios | La app dividida en servicios chicos e independientes que se comunican por red | Escalan por separado, pero suman complejidad operativa.
+Monolito modular | Un solo despliegue, pero con módulos bien separados por dominio | Punto medio entre monolito y microservicios.
+Arquitectura en capas | Presentación → lógica de negocio → acceso a datos |
+Clean Architecture / Hexagonal | El dominio en el centro, sin depender de frameworks ni bases de datos. La infraestructura se conecta mediante puertos y adaptadores. |
+Event-driven architecture | Los componentes se comunican emitiendo y escuchando eventos |
+Message queue | Cola para comunicar servicios de forma asincrónica | RabbitMQ, SQS, Kafka.
+Pub/Sub | Publicadores emiten mensajes a un tópico y todos los suscriptores los reciben |
+Kafka | Plataforma distribuida de streaming de eventos basada en un log persistente |
+Serverless | Ejecutar funciones sin administrar servidores. Se paga por uso. | AWS Lambda, Cloudflare Workers.
+Cold start | Demora de la primera invocación de una función serverless inactiva |
+CQRS | Command Query Responsibility Segregation | Separar el modelo de escritura del de lectura.
+Event sourcing | Guardar todos los eventos que cambiaron el estado en lugar de solo el estado actual |
+Circuit breaker | Deja de llamar a un servicio que falla repetidamente, para no empeorar la situación |
+Retry con backoff exponencial | Reintentar esperando cada vez más (1 s, 2 s, 4 s...), idealmente con jitter (aleatoriedad) |
+Singleton | Patrón que garantiza una sola instancia de una clase | Usar con cuidado: es estado global.
+Factory | Patrón que delega la creación de objetos a un método o clase especializada |
+Builder | Patrón para construir objetos complejos paso a paso | new UserBuilder().name("Ana").age(30).build()
+Adapter | Patrón que convierte la interfaz de una clase en otra que el cliente espera |
+Decorator | Patrón que agrega comportamiento a un objeto envolviéndolo, sin modificar su clase |
+Facade | Patrón que ofrece una interfaz simple sobre un subsistema complejo |
+Proxy (patrón) | Objeto intermediario que controla el acceso a otro | Caché, lazy loading, control de permisos.
+Observer | Patrón donde un objeto notifica a sus suscriptores cuando cambia | Base de los eventos y de la programación reactiva.
+Strategy | Patrón que encapsula algoritmos intercambiables detrás de una misma interfaz |
+Command | Patrón que encapsula una acción como objeto | Permite deshacer, encolar o registrar acciones.
+Repository | Patrón que abstrae el acceso a datos como si fuera una colección en memoria |
+Dependency Injection container | Herramienta que crea objetos y les inyecta sus dependencias automáticamente |
+Separation of concerns | Cada parte del sistema se ocupa de una sola cosa |
+Alta disponibilidad | El sistema sigue funcionando aunque fallen componentes | Redundancia, sin puntos únicos de falla.
+Single point of failure | Componente cuya caída tira abajo todo el sistema |
+Escalabilidad | Capacidad de soportar más carga agregando recursos |
+Stateless service | Servicio que no guarda estado entre requests | Fácil de escalar horizontalmente.
+Observabilidad | Entender el estado interno del sistema desde afuera | Logs, métricas y trazas (traces).
+Logs vs métricas vs trazas | Logs: eventos con detalle. Métricas: números agregados en el tiempo. Trazas: el recorrido de un request entre servicios. |
+Feature flag | Interruptor para activar o desactivar funcionalidades sin desplegar de nuevo |
+Blue-green deployment | Dos entornos idénticos: se despliega en el inactivo y se cambia el tráfico de golpe |
+Canary release | Lanzar a un porcentaje chico de usuarios primero y luego ampliar |
+Rolling deployment | Reemplazar las instancias de a poco |
+Backpressure | Mecanismo para que un consumidor lento frene a un productor rápido |
+Throttling | Limitar deliberadamente la velocidad de procesamiento o de requests |
+Debounce vs throttle | Debounce: ejecuta cuando pasó un tiempo sin eventos. Throttle: como máximo una vez cada X tiempo. | Debounce para buscadores; throttle para scroll.

@@ -550,6 +550,14 @@ namespace Tarjetas
 
         static Drawing.Icon MakeIcon()
         {
+            // Ícono embebido (src\app.ico), en el tamaño que usa la bandeja según la escala de pantalla
+            try
+            {
+                using (var s = System.Reflection.Assembly.GetExecutingAssembly().GetManifestResourceStream("app.ico"))
+                    if (s != null) return new Drawing.Icon(s, WinForms.SystemInformation.SmallIconSize);
+            }
+            catch { }
+
             var bmp = new Drawing.Bitmap(32, 32);
             using (var g = Drawing.Graphics.FromImage(bmp))
             {

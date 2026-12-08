@@ -11,6 +11,7 @@ Start-Sleep -Milliseconds 300
 
 & $csc /nologo /codepage:65001 /optimize+ /target:winexe /platform:anycpu `
     /out:"$root\TarjetasApp.exe" `
+    /win32icon:"$root\src\app.ico" /resource:"$root\src\app.ico",app.ico `
     /lib:"$wpf" `
     /r:PresentationFramework.dll /r:PresentationCore.dll /r:WindowsBase.dll /r:System.Xaml.dll `
     /r:System.Windows.Forms.dll /r:System.Drawing.dll `
